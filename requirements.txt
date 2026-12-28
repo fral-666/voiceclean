@@ -1,0 +1,4 @@
+numpy
+sounddevice
+pyrnnoise==0.4.6
+pyinstaller
